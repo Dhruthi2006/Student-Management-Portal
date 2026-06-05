@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="#">CVR Student Portal</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="StudentManagement.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="dashboard.html">Dashboard</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="profile.html">Profile</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="Contact.html">Contact</a>
+                </li>
+                <li class="nav-item ">
+                        <select class="form-select bg-dark text-white">
+
+                            <option value="1" class="text-white">Courses</option>
+                            <option value="2" class="text-white">AIML</option>
+                            <option value="3" class="text-white">AIDS</option>
+                            <option value="4" class="text-white">ECE</option>
+                        </select>
+                    </li>
+                    
+                    <button type="button" class="btn btn-primary" onclick="document.location='dashboard.html'">
+                        Dashboard
+                    </button>>
+            </ul>
+             
+            <!-- Dark Mode Toggle (Bootstrap utility style UI) -->
+            <div class="form-check form-switch text-white me-3">
+                <input class="form-check-input" type="checkbox" id="darkModeToggle">
+                <label class="form-check-label" for="darkModeToggle">
+                    Dark Mode
+                </label>
+            </div>
+
+            <button class="btn btn-outline-light">Login</button>
+
+        </div>
+    </div>
+</nav>
+    <div class="container my-5">
+    <div class="row align-items-center">
+
+        <!-- Left Content -->
+        <div class="col-lg-6 text-center text-lg-start">
+
+            <h1 class="display-4 fw-bold mb-4">
+                Welcome to CVR College of Engineering
+            </h1>
+
+            <p class="lead">
+                Established in 2001, CVR College of Engineering (CVRCE) is a premier
+                autonomous engineering institution located in Vastunagar,
+                Mangalpalli, Telangana. Affiliated with JNTUH, the college is
+                recognized for its academic excellence, offering a diverse array
+                of B.Tech, M.Tech, and Ph.D. programs with consistently high
+                placement records.
+            </p>
+
+            <button type="button" class="btn btn-primary mt-3"
+                onclick="document.location='Registration.html'">
+                Register Now
+            </button>
+
+        </div>
+
+        <!-- Right Carousel -->
+        <div class="col-lg-6 mt-4 mt-lg-0">
+
+            <div id="collegeCarousel" class="carousel slide shadow-lg rounded overflow-hidden" data-bs-ride="carousel">
+
+                <!-- Indicators -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#collegeCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#collegeCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#collegeCarousel" data-bs-slide-to="2"></button>
+                </div>
+
+                <!-- Slides -->
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+                        <img src="https://media.istockphoto.com/id/1588289974/photo/multiracial-group-of-happy-students-in-lecture-hall-looking-at-camera.jpg?s=612x612&w=0&k=20&c=9UzdPoenOC6Zwc07TzdkeD4XZpbAnJz4dFwYv2195Kg="
+                            class="d-block w-100" alt="College 1">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="https://plus.unsplash.com/premium_photo-1680807869780-e0876a6f3cd5?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGNvbGxlZ2V8ZW58MHx8MHx8fDA%3D"
+                            class="d-block w-100" alt="College 2">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="https://plus.unsplash.com/premium_photo-1677567996070-68fa4181775a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Y29sbGVnZXxlbnwwfHwwfHx8MA%3D%3D"
+                            class="d-block w-100" alt="College 3">
+                    </div>
+
+                </div>
+
+                <!-- Controls -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#collegeCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#collegeCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>
+    <div class="container my-5">
+        <div class="row g-4">
+            <div class="container text-center mb-4">
+                <h2 class="fw-bold">Our Services</h2>
+                <p class="text-muted">
+                    Manage student records, attendance, and academic results efficiently.
+                </p>
+            </div>
+            <!-- Student Registration -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow">
+                    <img src="https://media.istockphoto.com/id/1463050489/photo/online-application-form-for-modish-registration.jpg?s=612x612&w=0&k=20&c=DKPBOubU6fsaY8Zmrp263zWm79zIjOf4URSUfcwupGQ="
+                        class="card-img-top" style="height:200px; object-fit:cover;" alt="Student Registration">
+                    <div class="card-body">
+                        <h5 class="card-title">Student Registration</h5>
+                        <p class="card-text">
+                            Register new students, manage personal details, course
+                            enrollment, and maintain student records efficiently.
+                        </p>
+                        <a href="#" class="btn btn-primary">Register Student</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Attendance Management -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow">
+                    <img src="https://media.istockphoto.com/id/2230297545/vector/attendance-with-checklist-questionnaire-survey-clipboard-task-list.jpg?s=612x612&w=0&k=20&c=apgbx9fZnW2ca7GR5bQ0CJwFJ97ANc6PerkOfCDxlFI="
+                        class="card-img-top" style="height:200px; object-fit:cover;" alt="Attendance Management">
+                    <div class="card-body">
+                        <h5 class="card-title">Attendance Management</h5>
+                        <p class="card-text">
+                            Track daily attendance, monitor student participation,
+                            and generate attendance reports with ease.
+                        </p>
+                        <a href="#" class="btn btn-success">Manage Attendance</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Results Management -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow">
+                    <img src="https://media.istockphoto.com/id/912932534/photo/results-wooden-letters-on-the-office-desk-informative-and-communication-background.jpg?s=612x612&w=0&k=20&c=zSThUv4f1Px7yj6uCsabeuPrqNyQqjqprj_Zl3BQglc="
+                        class="card-img-top" style="height:200px; object-fit:cover;" alt="Results Management">
+                    <div class="card-body">
+                        <h5 class="card-title">Results Management</h5>
+                        <p class="card-text">
+                            View, update, and analyze student examination results
+                            and academic performance records.
+                        </p>
+                        <a href="#" class="btn btn-warning">View Results</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+
+            <p class="mb-3">
+                &copy; 2026 CVR College of Engineering. All Rights Reserved.
+            </p>
+
+            <a href="#" class="text-white mx-3">
+                <i class="fab fa-facebook fa-lg"></i>
+            </a>
+
+            <a href="#" class="text-white mx-3">
+                <i class="fab fa-instagram fa-lg"></i>
+            </a>
+
+            <a href="#" class="text-white mx-3">
+                <i class="fab fa-linkedin fa-lg"></i>
+            </a>
+
+            <a href="#" class="text-white mx-3">
+                <i class="fab fa-x-twitter fa-lg"></i>
+            </a>
+
+        </div>
+    </footer>
+
+
+    <script>
+        document.getElementById("darkModeToggle").addEventListener("change", function () {
+            document.body.classList.toggle("bg-dark");
+            document.body.classList.toggle("text-white");
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+
+</html>
